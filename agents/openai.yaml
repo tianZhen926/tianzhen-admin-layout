@@ -1,0 +1,4 @@
+interface:
+  display_name: "天真后台布局"
+  short_description: "统一天真的博客后台深青主题、列表页面和弹窗布局规范"
+  default_prompt: "使用 $tianzhen-admin-layout 统一新增的后台管理页面样式和布局。"
